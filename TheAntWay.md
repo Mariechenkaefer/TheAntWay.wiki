@@ -55,7 +55,7 @@
 * Abb: 3: [Wie Schwarmintelligenz die Wissenschaft herausfordert](https://www.elektronikpraxis.de/schwarm-vernetzung-tiere-intelligenz-a-8ff01c1fe4d521b8b721ee67df7b3988/)
 * Abb: 4: [Ameisen: So beugen Sie einem Befall vor](https://www.submission.de/news.php/Ameisen:-So-beugen-Sie-einem-Befall-vor.html)
 * Abb: 5: [Ameisenalgorithmus](https://de.wikipedia.org/wiki/Ameisenalgorithmus)
-* Abb: 6: [Botenstoff e und Wehrsekrete](https://www.mnu.de/attachments/520_MNU_Heft_2012_5_Wegner_Botenstoffe.pdf)
+* Abb: 6: [Botenstoffe und Wehrsekrete](https://www.mnu.de/attachments/520_MNU_Heft_2012_5_Wegner_Botenstoffe.pdf)
 * Abb: 7: [Rote Gartenameise, Rote Knotenameise, Rotgelbe Knotenameise (Myrmica rubra), betasten sich](https://www.imago-images.de/st/0077923682)
 * Abb: 8: [6-Amyl-α-pyrone](https://en.wikipedia.org/wiki/6-Amyl-%CE%B1-pyrone)
 * Abb: 9: [Anatomie](https://www.ameisenhaltung.de/anatomie/)
