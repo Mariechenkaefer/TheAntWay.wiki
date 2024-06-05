@@ -1,5 +1,3 @@
-# TheAntWay
-
 > Lässt sich Schwarmintelligenz – am Beispiel von Ameisen bei der Futtersuche – mit Techniken der Informatik modellieren und simulieren?
 
 ![ant](https://github.com/Mariechenkaefer/TheAntWay/assets/157114192/15252b35-e570-46f2-9c9d-9c2a21e8cd06)
